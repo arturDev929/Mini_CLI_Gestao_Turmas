@@ -1,0 +1,17 @@
+PROXIMO_ID:6
+Grupo:ID:1;Numero:1;Disciplina:PT;Tema:PT;Lider:0
+Aluno:Artur Macumba Paulo;20250497;arturpaulo929@gmail.com;929277043
+FIM_GRUPO
+Grupo:ID:2;Numero:1;Disciplina:PT;Tema:12345;Lider:0
+Aluno:Artur Macumba Paulo;20250497;arturpaulo929@gmail.com;929277043
+FIM_GRUPO
+Grupo:ID:3;Numero:1;Disciplina:MIC;Tema:A;Lider:0
+Aluno:Artur Macumba Paulo;20250497;arturpaulo929@gmail.com;929277043
+FIM_GRUPO
+Grupo:ID:4;Numero:2;Disciplina:MIC;Tema:B;Lider:0
+Aluno:Albero Zongo dos Santos;20252483;albertozongodossantos@gmail.com;972348441
+FIM_GRUPO
+Grupo:ID:5;Numero:1;Disciplina:ICC;Tema:ICC;Lider:1
+Aluno:Albero Zongo dos Santos;20252483;albertozongodossantos@gmail.com;972348441
+Aluno:Artur Macumba Paulo;20250497;arturpaulo929@gmail.com;929277043
+FIM_GRUPO
